@@ -26,6 +26,7 @@ if __name__ == "__main__":
     print("Addition:", add(20, 20))
     print("Subtraction:", subtract(30, 10))
     print("Multiplication:", multiply(5, 4))
+    print("Addition:", add(20, 20))
 
     print("\nExecuting Automated Tests...\n")
     unittest.main(argv=['first-arg-is-ignored'], exit=False)
